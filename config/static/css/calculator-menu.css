@@ -55,15 +55,63 @@
     .site-header .main-nav .nav-link { padding-inline: 7px; }
 }
 
-/* Desktop calculators occupy the upper right corner, outside the main menu. */
+/* Right-hand actions share one baseline with the navigation. */
 .calc-nav-desktop { display: none; }
 @media (min-width: 1200px) {
-    .calc-nav-desktop { display: block; }
+    .calc-nav-desktop { display: block; order: 2; flex: 0 0 auto; }
     .calc-nav-desktop .calc-nav > .calc-nav__panel { left: auto; right: 0; }
-    #sp-header .home-header__contact { align-items: flex-end; gap: 3px; }
+    #sp-header > .row {
+        grid-template-columns: 100px minmax(0, 1fr) auto;
+        column-gap: 22px;
+        padding-inline: clamp(24px, 2.5vw, 48px);
+    }
+    #sp-header .home-header__contact {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 18px;
+        justify-self: end;
+    }
     #sp-header .home-header__contact > span { display: none; }
-    #sp-header .calc-nav-desktop .calc-nav__toggle { min-height: 36px; padding: 6px 10px; }
-    .site-header .header-actions { flex-direction: column; align-items: flex-end; gap: 4px; }
-    .site-header .calc-nav-desktop .calc-nav__toggle { min-height: 34px; padding: 5px 10px; }
-    .site-header .header-search #search-input { height: 34px; }
+    #sp-header .home-header__contact > a {
+        order: 1;
+        font-size: 15px;
+        font-weight: 500;
+    }
+    #sp-header #sp-menu .home-header__links { gap: clamp(12px, 1.2vw, 22px); }
+    .site-header .header-inner {
+        box-sizing: border-box;
+        width: calc(100% - 48px);
+        max-width: 1440px;
+        gap: 16px;
+    }
+    .site-header .header-actions {
+        flex-direction: row;
+        align-items: center;
+        gap: 14px;
+        min-width: 0;
+    }
+    .site-header .header-search {
+        order: 1;
+        min-width: 0;
+        width: 190px;
+        flex: 0 1 190px;
+    }
+    .site-header .header-search #search-input {
+        box-sizing: border-box;
+        height: 42px;
+    }
+    .calc-nav-desktop .calc-nav__toggle {
+        min-height: 42px;
+        padding: 9px 11px;
+        font-weight: 500;
+        border-color: #b58a4b80;
+        background: #d5a3570d;
+    }
+}
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+    .site-header .main-nav { gap: 2px; }
+    .site-header .main-nav .nav-link { padding-inline: 5px; font-size: 13px; white-space: nowrap; }
+    .site-header .header-search { width: 165px; flex-basis: 165px; }
+    .site-header .header-actions { gap: 10px; }
 }
