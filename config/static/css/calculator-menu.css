@@ -115,3 +115,27 @@
     .site-header .header-search { width: 165px; flex-basis: 165px; }
     .site-header .header-actions { gap: 10px; }
 }
+
+/* Keep the phone and its caption together beside the calculator button. */
+#sp-header .home-header__phone {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    order: 1;
+}
+#sp-header .home-header__phone > a {
+    color: #fff;
+    font: 500 15px/1.4 Arial, sans-serif;
+    text-decoration: none;
+}
+#sp-header .home-header__phone > a:hover { color: #e8c58f; }
+#sp-header .home-header__phone > a:focus-visible { outline: 2px solid #d5a357; outline-offset: 3px; }
+#sp-header .home-header__phone > span {
+    display: block;
+    color: #c8c8c8;
+    font: 400 11px/1.4 Arial, sans-serif;
+}
+@media (max-width: 575.98px) {
+    #sp-header .home-header__phone > a { font-size: 13px; }
+    #sp-header .home-header__phone > span { font-size: 10px; }
+}
