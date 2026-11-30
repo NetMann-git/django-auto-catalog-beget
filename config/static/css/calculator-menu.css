@@ -72,6 +72,7 @@
         gap: 18px;
         justify-self: end;
     }
+    #sp-header .home-header__contact > .calc-nav-desktop { order: 0; }
     #sp-header .home-header__contact > span { display: none; }
     #sp-header .home-header__contact > a {
         order: 1;
