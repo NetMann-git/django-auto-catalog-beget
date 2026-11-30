@@ -54,3 +54,16 @@
     .site-header .main-nav { gap: 3px; }
     .site-header .main-nav .nav-link { padding-inline: 7px; }
 }
+
+/* Desktop calculators occupy the upper right corner, outside the main menu. */
+.calc-nav-desktop { display: none; }
+@media (min-width: 1200px) {
+    .calc-nav-desktop { display: block; }
+    .calc-nav-desktop .calc-nav > .calc-nav__panel { left: auto; right: 0; }
+    #sp-header .home-header__contact { align-items: flex-end; gap: 3px; }
+    #sp-header .home-header__contact > span { display: none; }
+    #sp-header .calc-nav-desktop .calc-nav__toggle { min-height: 36px; padding: 6px 10px; }
+    .site-header .header-actions { flex-direction: column; align-items: flex-end; gap: 4px; }
+    .site-header .calc-nav-desktop .calc-nav__toggle { min-height: 34px; padding: 5px 10px; }
+    .site-header .header-search #search-input { height: 34px; }
+}

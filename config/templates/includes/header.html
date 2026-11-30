@@ -15,7 +15,6 @@
         <nav class="main-nav" aria-label="Основная навигация">
             <a href="{% url 'home' %}" class="nav-link">Главная</a>
             <a href="{% url 'catalog:catalog' %}" class="nav-link{% if request.resolver_match.namespace == 'catalog' %} is-active{% endif %}">Каталог</a>
-            {% include 'includes/calculator_menu.html' %}
             <a href="{% url 'catalog:comparison' %}" class="nav-link">Сравнение <span class="badge-count" id="comparison-count">{{ comparison_ids|length }}</span></a>
             <a href="{% url 'wishlist:list' %}" class="nav-link">Избранное <span class="badge-count" id="wishlist-count">{{ wishlist_count }}</span></a>
             <a href="{% url 'catalog:recently_viewed' %}" class="nav-link">История <span class="badge-count" id="recently-viewed-count">{{ recently_viewed_ids|length }}</span></a>
@@ -31,6 +30,7 @@
         </nav>
 
         <div class="header-actions">
+            <div class="calc-nav-desktop">{% include 'includes/calculator_menu.html' %}</div>
             <div id="search-container" class="header-search">
                 <input type="text" id="search-input" placeholder="Поиск по каталогу..." autocomplete="off" aria-label="Поиск по каталогу">
                 <div id="search-results" class="search-results" style="display:none;"></div>
