@@ -1,0 +1,10 @@
+<details class="calc-nav">
+    <summary class="calc-nav__toggle" data-tooltip="Выберите расчёт таможенных платежей или отдельный расчёт утильсбора">
+        <svg width="18" height="20" viewBox="0 0 18 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="1" width="14" height="18" rx="3"/><path d="M5 5h8M5 9h2m4 0h2M5 12h2m4 0h2M5 15h2m4 0h2"/></svg>
+        <span>Калькуляторы</span><span class="calc-nav__arrow" aria-hidden="true">⌄</span>
+    </summary>
+    <div class="calc-nav__panel">
+        <a class="calc-nav__link" href="{% url 'calculator:customs_clearance' %}"><strong>Растаможка автомобиля</strong><small>Пошлина, таможенный сбор и утильсбор</small></a>
+        <a class="calc-nav__link" href="{% url 'calculator:utilization_fee' %}"><strong>Утилизационный сбор</strong><small>Отдельный расчёт по параметрам автомобиля</small></a>
+    </div>
+</details>
